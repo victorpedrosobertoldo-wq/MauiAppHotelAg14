@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.HospedagemContratada"
+             NavigationPage.HasNavigationBar="False">
+    <VerticalStackLayout VerticalOptions="CenterAndExpand">
+        <Label Text="Suite Super Luxo" TextColor="Purple" FontFamily="Kalam" FontSize="50" HorizontalTextAlignment="Center"/>
+
+        <Frame Margin="10">
+            <HorizontalStackLayout>
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Adultos: "/>
+                    <Label Text="2" TextColor="Purple"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout Spacing="10">
+                    <Label Text="Crianças: "/>
+                    <Label Text="1" TextColor="Purple"/>
+                </HorizontalStackLayout>
+            </HorizontalStackLayout>
+        </Frame>
+        <Frame Margin="10">
+            <Grid ColumnDefinitions="*, *, *" RowDefinitions="auto, auto">
+                <Label Grid.Row="0" Grid.Column="0" Text="Check-in"/>
+                <Label Grid.Row="0" Grid.Column="1" Text="Check-out"/>
+                <Label Grid.Row="0" Grid.Column="2" Text="Estadia"/>
+
+                <Label Grid.Row="1" Grid.Column="0" Text="01/01/01"/>
+                <Label Grid.Row="1" Grid.Column="1" Text="02/02/02"/>
+                <Label Grid.Row="1" Grid.Column="2" Text="3"/>
+            </Grid>
+        </Frame>
+        <Frame Margin="10">
+            <HorizontalStackLayout Spacing="10">
+                <Label Text="Valor Final: "/>
+                <Label Text="R$ 250" TextColor="Purple"/>
+            </HorizontalStackLayout>
+        </Frame>
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="40">
+            <Button Text="Voltar" Clicked="Button_clicked" WidthRequest="200"/>
+            <Button Text="Sobre" Clicked="Button_Clicked_Sobre"/>
+        </HorizontalStackLayout>
+        
+    </VerticalStackLayout>
+</ContentPage>

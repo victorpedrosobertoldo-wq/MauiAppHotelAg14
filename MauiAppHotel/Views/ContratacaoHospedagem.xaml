@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.ContratacaoHospedagem"
+             Title="ContratacaoHospedagem"
+             NavigationPage.HasNavigationBar="False">
+                         
+    <VerticalStackLayout VerticalOptions="CenterAndExpand" Padding="10">
+    
+        <Label 
+            Text="Calculo da Diaria"
+            FontFamily="Kalam" 
+            TextColor="Purple"
+            FontSize="50"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            />
+        <Frame Padding="10">
+            <VerticalStackLayout>
+                <Grid RowDefinitions="auto, auto" ColumnDefinitions=" * , *, 2*" Padding="10">
+                    <Label Grid.Row="0" Grid.Column="0" Text="Adultos:"></Label>
+                    <Label Grid.Row="0" Grid.Column="1" Text="{Binding Value}" TextColor="Purple" BindingContext="{x:Reference stp_adultos}"></Label>
+                    <Stepper Grid.Row="0" Grid.Column="2" x:Name="stp_adultos" Minimum="0" Maximum="10" Increment="1" />
+
+                    <Label Grid.Row="1" Grid.Column="0" Text="Crianças:"></Label>
+                    <Label Grid.Row="1" Grid.Column="1" Text="{Binding Value}" TextColor="Purple" BindingContext="{x:Reference stp_criancas}"></Label>
+                    <Stepper Grid.Row="1" Grid.Column="2" x:Name="stp_criancas" Minimum="0" Maximum="10" Increment="1" />
+                </Grid>
+                <Label Text="Selecione a sua Suite" />
+                <Picker x:Name="pck_quarto" Title="Suites" ItemDisplayBinding="{Binding Descricao}"/>
+                <Frame Padding="10" Margin="10">
+                    <VerticalStackLayout>
+                        <Label Text="Periodo de Estadia" FontFamily="OpenSansSemibold" FontSize="20" VerticalOptions="Center" HorizontalOptions="Center" Padding="5"/>
+                        <HorizontalStackLayout Padding="10" Spacing="40">
+                            <Label Text="Check-in:" />
+                            <DatePicker x:Name="dtpck_check_in" Format="dd/MM/yyyy" DateSelected="dtpck_check_in_DateSelected"/> 
+                        </HorizontalStackLayout>
+                        <HorizontalStackLayout Padding="10" Spacing="30">
+                            <Label Text="Check-out:"/>
+                            <DatePicker x:Name="dtpck_check_out" Format="dd/MM/yyyy" />
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+                <Button Text="Avançar" TextColor="White" BackgroundColor="Purple" Clicked="OnButtonClicked"/>
+
+            </VerticalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+
+</ContentPage>

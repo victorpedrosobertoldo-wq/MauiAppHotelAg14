@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre"
+             NavigationPage.HasNavigationBar="False">
+            
+    
+    <VerticalStackLayout VerticalOptions="CenterAndExpand">
+        <Label 
+            Text="Sobre o Aplicativo"
+            FontFamily="Kalam"
+            TextColor="Purple"
+            FontSize="50"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Frame Padding="10" Margin="10">
+            <VerticalStackLayout >
+                <HorizontalStackLayout Spacing="30" Padding="10">
+                    <Label Text="Desenvolvedor:" FontFamily="OpenSansSemibold"  />
+                    <Label Text="Victor Pedroso Bertoldo" TextColor="Orange"/>
+                </HorizontalStackLayout>
+                <HorizontalStackLayout Spacing="30" Padding="10">
+                    <Label Text="Ano de Desenvolvimento:" FontFamily="OpenSansSemibold"/>
+                    <Label Text="2025" TextColor="Orange"/>
+                </HorizontalStackLayout>
+                <VerticalStackLayout Padding="10" Spacing="10">
+                    <Label Text="Objetivo" FontSize="25" HorizontalOptions="Center" TextColor="Purple" />
+                    <Label Text="O objetivo do aplicativo é proporcionar uma experiência moderna, segura e eficiente na reserva de hospedagens." FontFamily="Kalam" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+                <HorizontalStackLayout Spacing="30" Padding="10">
+                    <Label Text="Versão:" FontFamily="OpenSansSemibold"/>
+                    <Label Text="1.0" TextColor="Orange"/>
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </Frame>
+        <Button Text="Voltar" Clicked="Button_Clicked" HorizontalOptions="Center" WidthRequest="300"/>
+    </VerticalStackLayout>
+</ContentPage>
